@@ -1,5 +1,5 @@
 {% set name = "pyquil" %}
-{% set version = "4.23.0" %}
+{% set version = "4.24.0" %}
 
 {% set python_min = 3.11 %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/rigetti/pyquil/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 6f2288e8b39cbce4cdb83bb2410b4ce6175e610d79294acd28c1fe44770d2be1
+  sha256: 57aa542a47c7af16ed7065c81007e00e3c2d6dcfa1b06946019d34c83e9f10f7
 
 build:
   number: 0
